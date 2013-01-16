@@ -4,10 +4,7 @@
 
 Execute the following commands to download the AntennaPod repository and the repositories of its library projects:
 	
-	git clone https://github.com/danieloeh/AntennaPod.git  
-	cd AntennaPod
-	git submodule init  
-	git submodule update
+	git clone --recursive https://github.com/danieloeh/AntennaPod.git  
   
 Create a new directory called `libs` in the root directory of the AntennaPod repository. Next, download the following libraries and move their jar-file into the `libs` directory (You don't have to download these files manually if your are building with maven!):  
 
