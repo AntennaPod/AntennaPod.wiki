@@ -34,16 +34,24 @@ There are several different tools available for building AntennaPod. You only ha
 - In Eclipse, go to File → Import... → Android → Existing Android Code Into Workspace
 - Select the root directory of the AntennaPod repository as the root directory in the import dialog.
 - Deselect all projects except the one located in the root directory of AntennaPod (it should be called "MainActivity"). Click "Finish".
-- Next, you have to import two library projects. Open the same import dialog and select the same root directory as before. Deselect all projects except the one located in `submodules/ViewPagerIndicator/library` (it should be called "library"). Click "Finish" and rename the project, for example to "ViewPagerIndicator".
+- Next, you have to import three library projects. Open the same import dialog and select the same root directory as before. Deselect all projects except the one located in `submodules/ViewPagerIndicator/library` (it should be called "library"). Click "Finish" and rename the project, for example to "ViewPagerIndicator".
 - Open the import dialog again and deselect all projects except the one located in `submodules/ActionBarSherlock/library` (it should be called "library"). Click "Finish" and rename the project, for example to "ActionBarSherlock".
+- Open the import dialog again and deselect all projects except the one located in `submodules/dslv/library` (it should be called "library"). Click "Finish" and rename the project, for example to "dslv".
 - If you want to run tests, you can also import the test project that is located in the "test" directory. This step is optional.
+- Eclipse might refuse to build the app because of different versions of the support library. To solve this issue, right-click the AntennaPod project and go to Android Tools → Add Support Library... . Repeat this step with every one of the three library projects.
 - Wait until Eclipse has finished building the workspace. If no errors are displayed, you can start developing. Congratulations!
 
 ### Building on the command-line with maven
 
 - Set the environment variable called `ANDROID_HOME` to the location of your Android SDK installation
 - Make sure you have added the `tools` and `platform-tools` directories of the Android SDK to your `PATH`.
+- Clone the "drag-sort-listview" project (`git://github.com/bauerca/drag-sort-listview.git`) into a folder outside of the AntennaPod repository.
+- In the "drag-sort-listview" directory, execute the following command to add the library to your local maven repository:
 
+		mvn clean install  
+	
+	You might have to repeat this step if the version of the library that is used by AntennaPod changes.
+ 
 #### Building release APKs with maven (optional)
 
 - If you want to build signed release APKs and want them to be signed automatically by maven, create a new file called `settings.xml` in `~/.m2` if it doesn't exist yet.  
@@ -83,6 +91,7 @@ Build release APK:
 		android update project -n "AntennaPod" -p . -t "android-17"  
 		android update lib-project -p submodules/ActionBarSherlock/library/ -t "android-14"
 		android update lib-project -p submodules/ViewPagerIndicator/library/ -t "android-16"
+		android update lib-project -p submodules/dslv/library/ -t "android-14"
   
 #### Useful commands for building with ant
 
