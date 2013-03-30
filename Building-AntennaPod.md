@@ -6,7 +6,7 @@ Execute the following commands to download the AntennaPod repository and the rep
 	
 	git clone --recursive https://github.com/danieloeh/AntennaPod.git  
   
-Create a new directory called `libs` in the root directory of the AntennaPod repository. Next, download the following libraries and move their jar-file into the `libs` directory (You don't have to download these files manually if your are building with maven!):  
+Create a new directory called `libs` in the root directory of the AntennaPod repository. Next, download the following libraries and move their jar-file into the `libs` directory (You don't have to download these files manually if you are building with maven!):  
 
 - [flattr4j](http://www.shredzone.org/attachments/download/232/flattr4j-core-2.5.jar)
 - [Apache Commons Lang](http://commons.apache.org/lang/download_lang.cgi)
