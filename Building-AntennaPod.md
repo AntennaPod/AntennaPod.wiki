@@ -25,6 +25,11 @@ Execute the following command from the root directory of the AntennaPod reposito
 
 	cp src/de/danoeh/antennapod/util/flattr/FlattrConfig.java.example src/de/danoeh/antennapod/util/flattr/FlattrConfig.java
 	
+## Step 2A: 
+- In Eclipse, go to File → Import... → Android → Existing Android Code Into Workspace
+- Select the root directory of the AntennaPod repository as the root directory in the import dialog.
+- Deselect all projects except the one located in the root directory of AntennaPod (it should be called "AntennaPod"). Click "Finish".
+
 ## Step 3: Set up build system
 
 There are several different tools available for building AntennaPod. You only have to choose one of them.
