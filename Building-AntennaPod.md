@@ -11,6 +11,7 @@ Create a new directory called `libs` in the root directory of the AntennaPod rep
 - [flattr4j](http://www.shredzone.org/attachments/download/232/flattr4j-core-2.5.jar)
 - [Apache Commons Lang](http://commons.apache.org/lang/download_lang.cgi)
 - [Apache Commons IO](http://commons.apache.org/io/download_io.cgi)
+- [NineOldAndroids](https://github.com/downloads/JakeWharton/NineOldAndroids/nineoldandroids-2.4.0.jar)
 	
 ### Pulling from the main repository
 
