@@ -2,13 +2,25 @@
 
 ## Step 1: Clone the repository, download dependencies
 
+### Clone repository
+
 Execute the following commands to download the AntennaPod repository and the repositories of its library projects:
 	
 	git clone --recursive https://github.com/danieloeh/AntennaPod.git  
+	
+	
+### Set up the Android SDK
+In order to be able to build the app, you should download the following SDK components:
   
-Create a new directory called `libs` in the root directory of the AntennaPod repository. Next, download the following libraries and move their jar-file into the `libs` directory (You don't have to download these files manually if you are building with maven!):  
+- Android SDK tools, Android SDK platform-tools and Android SDK Build-tools
+- The latest version of the Android SDK platform
+- Android support repository
+- Android support library
 
-- [flattr4j](http://www.shredzone.org/attachments/download/232/flattr4j-core-2.5.jar)
+#### .jar dependencies (not necessary for maven and gradle)
+Create a new directory called `libs` in the root directory of the AntennaPod repository. Next, download the following libraries and move their jar-file into the `libs` directory:  
+
+- [flattr4j](http://www.shredzone.org/attachments/download/250/flattr4j-core-2.7.jar)
 - [Apache Commons Lang](http://commons.apache.org/lang/download_lang.cgi)
 - [Apache Commons IO](http://commons.apache.org/io/download_io.cgi)
 - [NineOldAndroids](https://github.com/downloads/JakeWharton/NineOldAndroids/nineoldandroids-2.4.0.jar)
@@ -30,28 +42,56 @@ Execute the following command from the root directory of the AntennaPod reposito
 
 There are several different tools available for building AntennaPod. You only have to choose one of them.
 
+### Building in Android Studio
+- In Android Studio, go to File → Import Project…
+- Select the root directoy of the AntennaPod repository and click "OK".
+- Select "import project from external model"
+- Select "gradle" in the list below "import project from external model" and click "Next"
+- Select "Use local gradle distribution" and type in the path to your Gradle home directory. Click "Finish"
+
+
 ### Building in Eclipse
 
 - In Eclipse, go to File → Import... → Android → Existing Android Code Into Workspace
 - Select the root directory of the AntennaPod repository as the root directory in the import dialog.
 - Deselect all projects except the one located in the root directory of AntennaPod (it should be called "MainActivity"). Click "Finish".
-- Next, you have to import three library projects. Open the same import dialog and select the same root directory as before. Deselect all projects except the one located in `submodules/ViewPagerIndicator/library` (it should be called "library"). Click "Finish" and rename the project, for example to "ViewPagerIndicator".
-- Open the import dialog again and deselect all projects except the one located in `submodules/ActionBarSherlock/library` (it should be called "library"). Click "Finish" and rename the project, for example to "ActionBarSherlock".
-- Open the import dialog again and deselect all projects except the one located in `submodules/dslv/library` (it should be called "library"). Click "Finish" and rename the project, for example to "dslv".
+- Next, you have to import two library projects. Open the same import dialog and select the same root directory as before. Deselect all projects except the one located in `submodules/dslv/library` (it should be called "library"). Click "Finish" and rename the project, for example to "dslv".
+- Repeat the previous step to import the appcompat-v7 library. It should be located in `Android SDK home/extras/android/support/v7/appcompat`.
+- In eclipse, right-click the AntennaPod project, then go to Properties → Android. Make sure that both library projects are referenced by AntennaPod.
 - If you want to run tests, you can also import the test project that is located in the "test" directory. This step is optional.
-- Eclipse might refuse to build the app because of different versions of the support library. To solve this issue, right-click the AntennaPod project and go to Android Tools → Add Support Library... . Repeat this step with every one of the three library projects.
+- Eclipse might refuse to build the app because of different versions of the support library. To solve this issue, right-click the AntennaPod project and go to Android Tools → Add Support Library... . Repeat this step with every one of the two library projects.
 - Wait until Eclipse has finished building the workspace. If no errors are displayed, you can start developing. Congratulations!
 
+### Building on the command-line with gradle
+- Make sure that you have installed gradle 1.6
+
+#### Useful commands for building with gradle
+
+Build debug APK:
+
+	gradle assembleDebug
+	
+Install debug APK on device:
+	
+	gradle installDebug
+	
+Build release APK
+
+	TODO
+	
+More commands can be found in the [Gradle Plugin User Guide](http://tools.android.com/tech-docs/new-build-system/user-guide)
 ### Building on the command-line with maven
 
 - Set the environment variable called `ANDROID_HOME` to the location of your Android SDK installation
 - Make sure you have added the `tools` and `platform-tools` directories of the Android SDK to your `PATH`.
-- Clone the "drag-sort-listview" project (`git://github.com/bauerca/drag-sort-listview.git`) into a folder outside of the AntennaPod repository.
-- In the "drag-sort-listview" directory, execute the following command to add the library to your local maven repository:
+- Navigate into the submodules/dslv directory of the AntennaPod project folder.
+- In the "dslv" directory, execute the following command to add the library to your local maven repository:
 
 		mvn clean install  
 	
 	You might have to repeat this step if the version of the library that is used by AntennaPod changes.
+
+- Use the [maven-android-sdk-deployer](https://github.com/mosabua/maven-android-sdk-deployer) to add the "support-v4" and "appcompat-v7" libraries to your local maven repository.
  
 #### Building release APKs with maven (optional)
 
@@ -83,23 +123,3 @@ Build APK for developing/debugging:
 Build release APK:
 
 	mvn clean install -P release
-	
-		
-### Building on the command-line with ant
-- Make sure you have added the `tools` and `platform-tools` directories of the Android SDK to your `PATH`.
-- From the root directory of the AntennaPod repository, execute the following commands:
-  
-		android update project -n "AntennaPod" -p . -t "android-17"  
-		android update lib-project -p submodules/ActionBarSherlock/library/ -t "android-14"
-		android update lib-project -p submodules/ViewPagerIndicator/library/ -t "android-16"
-		android update lib-project -p submodules/dslv/library/ -t "android-14"
-  
-#### Useful commands for building with ant
-
-Build APK for developing/debugging:  
-
-	ant debug
-  
-Build release APK:
-
-	ant release
