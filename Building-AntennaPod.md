@@ -73,7 +73,7 @@ Build debug APK:
 	
 Install debug APK on device:
 	
-	gradle installDebug
+	gradle installDebug			
 	
 Build release APK
 
@@ -123,3 +123,12 @@ Build APK for developing/debugging:
 Build release APK:
 
 	mvn clean install -P release
+	
+	
+## Running unit tests
+
+Unit test source files can be found in `src/instrumentationTest`. In order to run the unit tests, you have to set up gradle first (see `Building on the command-line with gradle` for details). Execute the following command to run the unit tests on all connected devices:
+
+	gradle connectedInstrumentTest
+	
+Once the unit tests have been run, a HTML report can be found in `build/report/`
