@@ -63,7 +63,7 @@ There are several different tools available for building AntennaPod. You only ha
 - Wait until Eclipse has finished building the workspace. If no errors are displayed, you can start developing. Congratulations!
 
 ### Building on the command-line with gradle
-- Make sure that you have installed gradle 1.6
+- Make sure that you have installed gradle 1.7
 
 #### Useful commands for building with gradle
 
