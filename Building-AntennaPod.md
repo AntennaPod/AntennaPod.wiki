@@ -75,11 +75,33 @@ Install debug APK on device:
 	
 	gradle installDebug			
 	
-Build release APK
-
-	TODO
+Print a list of all available commands:
+	
+	gradle tasks
 	
 More commands can be found in the [Gradle Plugin User Guide](http://tools.android.com/tech-docs/new-build-system/user-guide)
+
+### Building a release APK with gradle
+
+- If you want the release APK to be signed by gradle automatically, you have to create a file called `gradle.properties` in the root of the project's directory.
+- Add the following lines to the `gradle.properties` and replace the value to the right of the `=` with information about your keystore:
+
+		releaseStoreFile=keystore
+		releaseStorePassword=password
+		releaseKeyAlias=alias
+		releaseKeyPassword=password
+		
+#### Useful commands for building release versions with gradle
+
+Build release APK:
+
+	gradle assembleRelease
+	
+Install release APK on device:
+	
+	gradle installRelease
+
+
 ### Building on the command-line with maven
 
 - Set the environment variable called `ANDROID_HOME` to the location of your Android SDK installation
