@@ -108,14 +108,13 @@ Install release APK on device:
 
 - Set the environment variable called `ANDROID_HOME` to the location of your Android SDK installation
 - Make sure you have added the `tools` and `platform-tools` directories of the Android SDK to your `PATH`.
+- Use the [maven-android-sdk-deployer](https://github.com/mosabua/maven-android-sdk-deployer) to add the "support-v4" and "appcompat-v7" libraries as well as the latest "android" core platform dependency to your local maven repository.
 - Navigate into the submodules/dslv directory of the AntennaPod project folder.
 - In the "dslv" directory, execute the following command to add the library to your local maven repository:
 
 		mvn clean install  
 	
 	You might have to repeat this step if the version of the library that is used by AntennaPod changes.
-
-- Use the [maven-android-sdk-deployer](https://github.com/mosabua/maven-android-sdk-deployer) to add the "support-v4" and "appcompat-v7" libraries to your local maven repository.
  
 #### Building release APKs with maven (optional)
 
