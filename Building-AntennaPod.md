@@ -18,9 +18,8 @@ In order to be able to build the app, you should download the following SDK comp
 - Android support library
 
 #### .jar dependencies (not necessary for gradle)
-Create a new directory called `libs` in the root directory of the AntennaPod repository. Next, download the following libraries and move their jar-file into the `libs` directory. If you are using maven, you only have to download the 'Presto Client' library":  
+Create a new directory called `libs` in the root directory of the AntennaPod repository. Next, download the following libraries and move their jar-file into the `libs` directory:  
 
-- [Presto Client](http://www.aocate.com/presto/client/presto_client-0.8.5.jar)
 - [flattr4j](http://www.shredzone.org/attachments/download/250/flattr4j-core-2.7.jar)
 - [Apache Commons Lang](http://commons.apache.org/lang/download_lang.cgi)
 - [Apache Commons IO](http://commons.apache.org/io/download_io.cgi)
