@@ -27,7 +27,7 @@ Create a new directory called `libs` in the root directory of the AntennaPod rep
 	
 ### Pulling from the main repository
 
-This repository uses git submodules. That means you should run `git submodule update` every time you pull from the main repository to receive any changes in the submodules.
+This repository uses git submodules. That means you should run `git submodule update` every time you pull from the main repository to receive any changes in the submodules. You have to run 'git submodule init' before your first build.
 
 ## Step 2: Create FlattrConfig.java
 
