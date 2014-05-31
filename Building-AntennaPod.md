@@ -47,7 +47,8 @@ There are several different tools available for building AntennaPod. You only ha
 - Select the root directoy of the AntennaPod repository and click "OK".
 - Select "import project from external model"
 - Select "gradle" in the list below "import project from external model" and click "Next"
-- Select "Use local gradle distribution" and type in the path to your Gradle home directory. Click "Finish"
+- Select "Use default gradle wrapper". You can also configure Android Studio to use the version of gradle that is installed on your system, but you have to make sure that it is compatible with the project's setup. See `Building on the command-line with gradle` for a detailed description of the wrapper script. 
+- Click "Finish".
 
 
 ### Building in Eclipse
@@ -63,7 +64,17 @@ There are several different tools available for building AntennaPod. You only ha
 - Wait until Eclipse has finished building the workspace. If no errors are displayed, you can start developing. Congratulations!
 
 ### Building on the command-line with gradle
-- Make sure that you have installed gradle 1.10 or 1.11
+- You can either use the version of gradle that is installed on your system or the wrapper script `gradlew` in the project's repository. It is recommended to use the wrapper script because it will always use a version of gradle that is compatible with the project setup and it will update itself automatically if necessary.
+- If you use the version of gradle that is installed on your system, make sure to use the latest version of gradle.
+
+
+- The wrapper script can be found in the project's root folder. On Windows, you should use `gradlew.bat`, on all other operating system you should `gradlew`. You can execute the usual gradle commands by replacing the `gradle` command with `./gradlew`. For example  
+
+		gradle assembleDebug
+becomes 
+
+		./gradlew assembleDebug
+
 - Gradle will download the project's dependencies automatically when building the project.
 
 #### Useful commands for building with gradle
@@ -104,6 +115,8 @@ Install release APK on device:
 
 
 ### Building on the command-line with maven
+
+	The project's maven setup is not actively used at the moment, so it might break when dependencies change. You should build this project with gradle if possible.
 
 - Set the environment variable called `ANDROID_HOME` to the location of your Android SDK installation
 - Make sure you have added the `tools` and `platform-tools` directories of the Android SDK to your `PATH`.
