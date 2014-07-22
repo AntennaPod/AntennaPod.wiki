@@ -167,3 +167,11 @@ Unit test source files can be found in `src/instrumentationTest`. In order to ru
 	gradle connectedAndroidTest
 	
 Once the unit tests have been run, a HTML report can be found in `build/report/`
+
+## Troubleshooting
+If you see the error
+```
+Execution failed for task ':submodules:dslv:library:preBuild'.
+> The SDK Build Tools revision (19.0.3) is too low for project ':submodules:dslv:library'. Minimum required is 19.1.0
+```
+then edit the file ```submodules/dslv/library/build.gradle``` and replace ```19.0.3``` with ```19.1.0```. See [this issue](https://github.com/danieloeh/AntennaPod/issues/476) for further details.
