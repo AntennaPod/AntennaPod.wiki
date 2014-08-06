@@ -29,14 +29,15 @@ Create a new directory called `libs` in the root directory of the AntennaPod rep
 
 This repository uses git submodules. That means you should run `git submodule update` every time you pull from the main repository to receive any changes in the submodules. You have to run 'git submodule init' before your first build.
 
-## Step 2: Create FlattrConfig.java
-
+## Optional: Enter flattr API keys
 AntennaPod accesses the Flattr API for flattring podcasts. In order to gain access, a client ID and a client secret is required, which you can get by registering a new app on the flattr website. The official API credentials have been excluded from the public source code.  
-In order to successfully build the project, a java class called `FlattrConfig` with two fields containing the credentials has to be created in `src/de/danoeh/antennapod/util/flattr` . You can also use the file called `FlattrConfig.java.example` to do that. If you leave the two fields blank, everything except the authentication process will work. 
 
-Execute the following command from the root directory of the AntennaPod repository to create `FlattrConfig.java`:
+You can enter your own API credentials in the `gradle.properties` file in the root folder of the project like this:
 
-	cp src/de/danoeh/antennapod/util/flattr/FlattrConfig.java.example src/de/danoeh/antennapod/util/flattr/FlattrConfig.java
+	flattrAppKey="123"
+	flattrAppSecret="abc"
+	
+Note that adding API credentials is not necessary for building the app. If no credentials are added, the flattr integration of the app will be disabled.
 	
 ## Step 3: Set up build system
 
