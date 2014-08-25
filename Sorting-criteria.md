@@ -40,3 +40,9 @@ A high number gives a high priority. Priority is used for 2 things:
 * Episodes sorting: in the advanced or expert sort mode, AntennaPod can use this priority.
 
 A feed with a priority of 0 is disabled: AntennaPod will not update it, and will not download any episode. This is a way to temporarily disable or unsubscribe.
+
+## Favorites
+You can mark feeds as favorites. 
+* Downloading: for both feed update and episode download, AntennaPod will first treat favorite feeds.
+* Episodes sorting: in the advanced or expert sort mode, AntennaPod will show this on top.
+
