@@ -176,3 +176,5 @@ Execution failed for task ':submodules:dslv:library:preBuild'.
 > The SDK Build Tools revision (19.0.3) is too low for project ':submodules:dslv:library'. Minimum required is 19.1.0
 ```
 then edit the file ```submodules/dslv/library/build.gradle``` and replace ```19.0.3``` with ```19.1.0```. See [this issue](https://github.com/danieloeh/AntennaPod/issues/476) for further details.
+- - -
+If you get an error `Could not find com.android.support:appcompat-v7:21.0.2` when building with Gradle, try `android update sdk -u -a -t extra-android-m2repository`
