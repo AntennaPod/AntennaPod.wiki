@@ -113,52 +113,6 @@ Build release APK:
 Install release APK on device:
 	
 	gradle installRelease
-
-
-### Building on the command-line with maven
-
-	The project's maven setup is not actively used at the moment, so it might break when dependencies change. You should build this project with gradle if possible.
-
-- Set the environment variable called `ANDROID_HOME` to the location of your Android SDK installation
-- Make sure you have added the `tools` and `platform-tools` directories of the Android SDK to your `PATH`.
-- Use the [maven-android-sdk-deployer](https://github.com/mosabua/maven-android-sdk-deployer) to add the "support-v4" and "appcompat-v7" libraries as well as the latest "android" core platform dependency to your local maven repository.
-- Navigate into the submodules/dslv directory of the AntennaPod project folder.
-- In the "dslv" directory, execute the following command to add the library to your local maven repository:
-
-		mvn clean install  
-	
-	You might have to repeat this step if the version of the library that is used by AntennaPod changes.
- 
-#### Building release APKs with maven (optional)
-
-- If you want to build signed release APKs and want them to be signed automatically by maven, create a new file called `settings.xml` in `~/.m2` if it doesn't exist yet.  
-- Add the following lines to it or modify it accordingly if it already has any content. Replace the content of the `<sign.*>` tags with information about your keystore:
-
-		<settings>
-		<profiles>
-			<profile>
-		    	<activation>
-		        	<activeByDefault>true</activeByDefault>
-				</activation>
-				<properties>
-					<sign.keystore>/absolute/path/to/your.keystore</sign.keystore>
-					<sign.alias>youralias</sign.alias>
-					<sign.keypass>keypass</sign.keypass>
-					<sign.storepass>storepass</sign.storepass>
-				</properties>
-			</profile>
-		</profiles>
-		</settings>
-  
-#### Useful commands for building with maven
-
-Build APK for developing/debugging:  
-
-	mvn clean package
-  
-Build release APK:
-
-	mvn clean install -P release
 	
 	
 ## Running unit tests
