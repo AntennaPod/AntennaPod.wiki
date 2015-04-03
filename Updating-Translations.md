@@ -16,3 +16,6 @@ tx push -s -t
 ```
 tx pull -a
 ```
+
+# Reference
+* http://docs.transifex.com/guides/client#intro
