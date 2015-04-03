@@ -18,4 +18,4 @@ tx pull -a
 ```
 
 # Reference
-* http://docs.transifex.com/guides/client#intro
+* http://docs.transifex.com/guides/client
