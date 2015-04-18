@@ -9,6 +9,7 @@
 * Test on physical devices
 * Test on emulators (one each of 2.3, 4.x and 5.0)
 * Upload apk to dropbox and create an issue for the upcoming release, requesting people to test
+* Save app/build/outputs/mapping/release/mapping.txt so we can decode crashes as reported on Google play
 * What to do about Flattr API Keys?
 
 ## Source
