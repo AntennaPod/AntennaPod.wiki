@@ -1,5 +1,6 @@
 ## General
 
+* A feed item is *new* as long as the user has not interacted with (and thereby noticed) it
 * When new feed items are added, they start as *new*
  * Only exception: When a new feed is added, only the first feed item remains *new*, the other items are marked as *unplayed*
 
