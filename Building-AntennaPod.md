@@ -12,8 +12,8 @@ Execute the following commands to download the AntennaPod repository and the rep
 ### Set up the Android SDK
 In order to be able to build the app, you should download the following SDK components:
   
-- Android SDK tools, Android SDK platform-tools and Android SDK Build-tools
-- The latest version of the Android SDK platform
+- [Android SDK tools](https://developer.android.com/tools/sdk/tools-notes.html), Android SDK platform-tools and [Android SDK Build-tools](https://developer.android.com/tools/revisions/build-tools.html)
+- The latest version of the [Android SDK platform](https://developer.android.com/tools/revisions/platforms.html)
 - Android support repository
 - Android support library
 
@@ -44,7 +44,7 @@ Note that adding API credentials is not necessary for building the app. If no cr
 There are several different tools available for building AntennaPod. You only have to choose one of them.
 
 ### Building in Android Studio
-- In Android Studio, go to File → Import Project…
+- In [Android Studio](https://developer.android.com/sdk/index.html), go to File → Import Project…
 - Select the root directoy of the AntennaPod repository and click "OK".
 - Select "import project from external model"
 - Select "gradle" in the list below "import project from external model" and click "Next"
