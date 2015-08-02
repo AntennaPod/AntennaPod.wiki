@@ -9,8 +9,10 @@ Perhaps the best way to do this is to run ```tx init``` in a new directory (unre
 # Upload
 From the AntennaPod root folder:
 ```
-tx push -s -t
+tx push -s
 ```
+
+(If you want to push translations too add -t)
 
 # Download
 ```
