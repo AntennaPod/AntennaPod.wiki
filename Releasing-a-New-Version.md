@@ -5,7 +5,7 @@
 
 ## One Week Prior to Release
 * Stop making significant changes
-* Upload the source strings (core/values/strings.xml ?) to [Transifex](https://www.transifex.com/projects/p/antennapod/)
+* Upload the source strings (core/values/strings.xml ?) to [Transifex](https://www.transifex.com/antennapod/antennapod/)
 * Test on physical devices
 * Test on emulators (one each of 2.3, 4.x and 5.0)
 * Upload apk to dropbox and create an issue for the upcoming release, requesting people to test
