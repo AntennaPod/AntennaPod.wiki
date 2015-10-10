@@ -15,12 +15,16 @@ Perhaps the best way to do this is to run ```tx init``` in a new directory (unre
 ## Updating Translations
 When we update translations we must be careful to follow a specific workflow or else translations could be lost.  Avoid using ```tx push -t``` as that can overwrite the work of the translators.
 
-From the AntennaPod root folder with git in a clean state (e.g. nothing modified):
+From the AntennaPod root folder with git in a branch specific to these new translations state:
 ```
 # get the new translations
 tx pull -a
 # commit the new translations
 git commit ...
+# push the new translations up to GitHub
+git push origin <the branch name>
+# Submit a PR for these translations on GitHub
+
 # NOW send any updates to the source files
 tx push -s
 ```
