@@ -12,17 +12,17 @@ pip install transifex-client
 ## Create .transifexrc
 Perhaps the best way to do this is to run ```tx init``` in a new directory (unrelated to AntennaPod or it will mess up the .tx/config file). It will prompt you for your Transifex username and password.
 
-## Upload
-From the AntennaPod root folder:
-```
-tx push -s
-```
+## Updating Translations
+When we update translations we must be careful to follow a specific workflow or else translations could be lost.  Avoid using ```tx push -t``` as that can overwrite the work of the translators.
 
-(If you want to push translations too add -t)
-
-## Download
+From the AntennaPod root folder with git in a clean state (e.g. nothing modified):
 ```
+# get the new translations
 tx pull -a
+# commit the new translations
+git commit ...
+# NOW send any updates to the source files
+tx push -s
 ```
 
 ## Reference
