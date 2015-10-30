@@ -32,4 +32,4 @@ AntennaPod is under active development by volunteers. You can contribute too, wi
 * You're at the right spot - this very [GitHub project](www.github.com/AntennaPod/AntennaPod) - to share feature requests, bug reports and code contributions.
 * If you want to go more abstract and share your ideas, favourite podcasting moments and gratitude to all the volunteers, you should visit our [Google Group](https://groups.google.com/forum/#!forum/antennapod).
 * In case you encounter some translation mistakes, or want to AntennaPod to support your language, go over to to our [Transifex project](www.transifex.com/antennapod/antennapod) to give a helping hand.
-* Check out our [Beta Testing programme](Help-test-AntennaPod) to get the latest features first!
+* And definitely check out our [Beta Testing programme](Help-test-AntennaPod) to get the latest features first!
