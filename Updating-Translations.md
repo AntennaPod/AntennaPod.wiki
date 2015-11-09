@@ -1,5 +1,7 @@
 Transifex is used to do translation work for AntennaPod ([project page](https://www.transifex.com/antennapod/antennapod/)). Source strings are uploaded one to two weeks prior to release.
 
+When making changes to the source language (English), please use American spelling.
+
 #Online editing
 Just login to Transifex and register as a translator for the project.
 
