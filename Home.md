@@ -1,3 +1,4 @@
+<!-- --- title: The AntennaPod Wiki -->
 Welcome to the AntennaPod wiki! The place to store important information for users and developers and contributors alike.
 
 ### Info for users
