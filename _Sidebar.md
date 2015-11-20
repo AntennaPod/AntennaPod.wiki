@@ -5,7 +5,7 @@
 * [Soundcloud and Mixcloud in AntennaPod](using Soundcloud and Mixcloud channels)
 
 ### Developer- and contributers' info
-* [Building AntennaPod](Building AntennaPod)
 * [Updating Translations](Updating Translations)
+* [Building AntennaPod](Building AntennaPod)
 * [Releasing a New Version](Releasing a New Version)
 * [Sorting criteria](Proposal for sorting criteria)
