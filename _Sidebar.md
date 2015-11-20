@@ -2,8 +2,7 @@
 * [About AntennaPod](About AntennaPod)
 * [Help test AntennaPod](Help test AntennaPod)
 * [The New, The Played and the Unplayed](The New, The Played and the Unplayed)
-* [subscribing to Soundcloud and Mixcloud channels in AntennaPod](using Soundcloud and Mixcloud channels)
-* [The New, The Played and the Unplayed](New, Played, Unplayed)
+* [Soundcloud and Mixcloud in AntennaPod](using Soundcloud and Mixcloud channels)
 
 ### Developer- and contributers' info
 * [Building AntennaPod](Building AntennaPod)
