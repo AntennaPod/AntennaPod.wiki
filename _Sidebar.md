@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ### Info for users
 * [About AntennaPod](About AntennaPod)
 * [Help test AntennaPod](Help test AntennaPod)
