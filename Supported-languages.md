@@ -2,7 +2,8 @@ Here's a list of available languages for the app, and the extend to which they a
 
 Note that 'available' here means that translations are available, and not necessarily that the app can be used in these languages. Languages need to be manually added by the developers, and the two may therefore be out of sync. If you notice that a language that is translated is not available in the app, please let the developers know by creating a [new issue](https://github.com/AntennaPod/AntennaPod/issues/new).
 
-*Last update of this list: 20 November 2015. Data taken from the ['English' resource on Transifex](https://www.transifex.com/antennapod/antennapod/english/) (available after logging in)*
+*Last update of this list: 20 November 2015.<br />
+Data taken from the ['English' resource on Transifex](https://www.transifex.com/antennapod/antennapod/english/) (available after logging in).*
 
 * English (source language) // 100% // Nov 01, 04:03p.m.
 
