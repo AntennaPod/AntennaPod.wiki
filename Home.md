@@ -1,5 +1,7 @@
 Welcome to the AntennaPod wiki! The place to store important information for users and developers and contributors alike.
 
+    [[include:_Sidebar]]
+
 ### Info for users
 * [About AntennaPod](About AntennaPod)
 * [Help test AntennaPod](Help test AntennaPod)
