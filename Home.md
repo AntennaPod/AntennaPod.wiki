@@ -3,8 +3,9 @@ Welcome to the AntennaPod wiki! The place to store important information for use
 ### Info for users
 * [About AntennaPod](About AntennaPod)
 * [Help test AntennaPod](Help test AntennaPod)
+* [Supported languages](Supported languages)
 * [The New, The Played and the Unplayed](The New, The Played and the Unplayed)
-* [Soundcloud and Mixcloud in AntennaPod](using Soundcloud and Mixcloud channels)
+* [Using Soundcloud and Mixcloud channels](Soundcloud and Mixcloud in AntennaPod)
 
 ### Developer- and contributers' info
 * [Building AntennaPod](Building AntennaPod)
