@@ -1,3 +1,5 @@
+Welcome to the AntennaPod wiki! The place to store important information for users and developers and contributors alike.
+
 ### Info for users
 * [About AntennaPod](About AntennaPod)
 * [Help test AntennaPod](Help test AntennaPod)
@@ -6,7 +8,10 @@
 * [Using Soundcloud and Mixcloud channels](Soundcloud and Mixcloud in AntennaPod)
 
 ### Developer- and contributers' info
-* [Updating Translations](Updating Translations)
 * [Building AntennaPod](Building AntennaPod)
+* [Updating Translations](Updating Translations)
 * [Releasing a New Version](Releasing a New Version)
 * [Sorting criteria](Proposal for sorting criteria)
+
+### For producers
+* [Updated feed URLs (301 or 308 redirects)](https://github.com/AntennaPod/AntennaPod/wiki/Updated-feed-URLs-%28301-or-308-redirects%29)
