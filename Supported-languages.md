@@ -46,4 +46,4 @@ Data taken from the ['English' resource on Transifex](https://www.transifex.com/
 * Portuguese (Brazil) // 62% // Nov 1st, 5:03 pm [pt_BR]
 
 ---
-Note that 'available' here means that translations are available. As languages need to be manually added into AntennaPod, it may be possible that one of the above languages is not actually available. If that's the case, please let the developers know by creating a [new issue](https://github.com/AntennaPod/AntennaPod/issues/new) or add the relevant data in [AntennaPod/.tx/config](https://github.com/AntennaPod/AntennaPod/blob/develop/.tx/config) yourself.
+Note that 'available' here means that translations are available. As languages need to be manually added into AntennaPod, it may be possible that one of the above languages is not actually available. If that's the case, please let the developers know by creating a [new issue](https://github.com/AntennaPod/AntennaPod/issues/new) or create a Pull Request to add the relevant data in [AntennaPod/.tx/config](https://github.com/AntennaPod/AntennaPod/blob/develop/.tx/config) yourself.
