@@ -67,7 +67,7 @@ Source strings are uploaded to Transifex one to two weeks prior to release. The 
 * [AntennaPod/.tx/config](https://github.com/AntennaPod/AntennaPod/blob/develop/.tx/config) → The transifex project configuration. Indicates which translation files (eg trans.fr or trans.sv_SE) need to be placed in which folder in the codebase
 * [AntennaPod/core/src/main/res/](https://github.com/AntennaPod/AntennaPod/tree/develop/core/src/main/res) → The folder in the codebase where all translation files are stored. Each language has its own folder, eg values-fr or values-sv-rSE, with in that folder a strings.xml file.
 
-[AntennaPod/core/src/main/java/de/danoeh/antennapod/core/util/LangUtils.java](https://github.com/AntennaPod/AntennaPod/blob/develop/core/src/main/java/de/danoeh/antennapod/core/util/LangUtils.java) seems to just tell the user what language a certain podcast is in. Doesn't have anything to do with translations.)
+([AntennaPod/core/src/main/java/de/danoeh/antennapod/core/util/LangUtils.java](https://github.com/AntennaPod/AntennaPod/blob/develop/core/src/main/java/de/danoeh/antennapod/core/util/LangUtils.java) seems to just tell the user what language a certain podcast is in. Doesn't have anything to do with translations.)
 
 ## Adding a new language
 1. Start off with translating AntennaPod on Transifex. You can ask on the [Google group](https://groups.google.com/forum/#!forum/antennapod) for help with translations work. When you're done:
