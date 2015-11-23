@@ -12,3 +12,6 @@ Welcome to the AntennaPod wiki! The place to store important information for use
 * [Updating Translations](Updating Translations)
 * [Releasing a New Version](Releasing a New Version)
 * [Sorting criteria](Proposal for sorting criteria)
+
+### For producers
+* [Updated feed URLs (301 or 308 redirects)](https://github.com/AntennaPod/AntennaPod/wiki/Updated-feed-URLs-%28301-or-308-redirects%29)
