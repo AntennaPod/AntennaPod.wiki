@@ -12,4 +12,4 @@
 * [Sorting criteria](Proposal for sorting criteria)
 
 ### For producers
-* [Updated feed URLs (301 or 308 redirects)](https://github.com/AntennaPod/AntennaPod/wiki/Updated-feed-URLs-%28301-or-308-redirects%29)
+* [Updated feed URLs<br />(301 or 308 redirects)](https://github.com/AntennaPod/AntennaPod/wiki/Updated-feed-URLs-%28301-or-308-redirects%29)
