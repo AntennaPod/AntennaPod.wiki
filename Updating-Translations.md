@@ -1,4 +1,5 @@
 Transifex is used to do translation work for AntennaPod ([project page](https://www.transifex.com/antennapod/antennapod/)).
+
 **On this page:**
 * [Editing translations (on- & offline)](#editing-translations)
 * [Questions](#questions)
