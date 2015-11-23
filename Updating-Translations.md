@@ -1,9 +1,9 @@
 Transifex is used to do translation work for AntennaPod ([project page](https://www.transifex.com/antennapod/antennapod/)).
 
 **On this page:**
-* [Editing translations (on- & offline)](#editing-translations)
-* [Questions](#questions)
-* [Translation files and process](#translation-files-and-process)
+- [Editing translations (on- & offline)](#editing-translations)
+- [Questions](#questions)
+- [Translation files and process](#translation-files-and-process)
 
 #Editing translations
 **Online**: Just login to Transifex and register as a translator for the project.
