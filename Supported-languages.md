@@ -1,4 +1,4 @@
-Here's a list of available languages for the app, and the extend to which they are translated. The threshold for this list is set at 60% (translated strings), but languages with fewer translations are also included in the app.
+Here's a list of available languages for the app, and the extend to which they are translated. The threshold for this list is set at 60% (translated strings), but languages with fewer translations are also included in the app. You are invited to help [update the translations](Updating Translations).
 
 *Last update of this list: 20 November 2015.<br />
 Data taken from the ['English' resource on Transifex](https://www.transifex.com/antennapod/antennapod/english/) (available after logging in).*
