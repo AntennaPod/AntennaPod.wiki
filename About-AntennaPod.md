@@ -22,7 +22,7 @@ KEEP TRACK, SHARE & APPRECIATE<br>
 CONTROL THE SYSTEM
 * Take control over automated downloading: choose feeds, exclude mobile networks, select specific WiFi networks, require the phone to be charging and set times or intervals<br>
 * Manage storage by setting the amount of cached episodes, smart deletion (based on your favourites and play status) and selecting your preferred location<br>
-* Use AntennaPod in your language ([supported languages](Supported languages))<br>
+* Use AntennaPod [in your language](Supported languages)<br>
 * Adapt to your environment using the light and dark theme<br>
 * Back-up your subscriptions with the gPodder.net integration and OPML export
 
