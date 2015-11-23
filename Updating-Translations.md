@@ -1,7 +1,5 @@
 Transifex is used to do translation work for AntennaPod ([project page](https://www.transifex.com/antennapod/antennapod/)). Source strings are uploaded one to two weeks prior to release.
 
-When making changes to the source language (English), please use American spelling.
-
 #Online editing
 Just login to Transifex and register as a translator for the project.
 
@@ -46,6 +44,10 @@ In the repo, we are the only ones writing to the english strings, all the other 
 
 ## [I'm sure I have translated a certain, rather long, string before. This translation never made it into the app: the source string was updated before translations were pulled to git. As the source string was replaced, my translation has been removed from Transifex. Would it be possible to recover this string somehow?](https://github.com/AntennaPod/AntennaPod/issues/1257)
 All data ever entered for a project gets stored in the 'Translation Memory' of Transifex. Though this database doesn't seem to be accessible to the developers, rest assured that your previous translation work will show up under the 'suggestions' if the old and the new string are somewhat similar. It just takes a while for Transifex process and match old and new source and translation strings, so come back to Transifex in a few days!
+
+##How to update the Enlglish (source) strings?
+Source strings (English) are stored in [ AntennaPod/core/src/main/res/values/strings.xml
+](https://github.com/AntennaPod/AntennaPod/blob/develop/core/src/main/res/values/strings.xml); you do a Pull Request to update that file. When making changes to the source language, please use American spelling.
 
 ##[Why don't you run automatic checks to approve that strings in all languages are present, before merging pull requests into the master branch?](https://github.com/AntennaPod/AntennaPod/pull/1369#issuecomment-158369514)
 This is simply a matter of convention; we didn't do it in the past and introducing such checks might lead to some difficulties. What to do with the information that a language is incomplete, for example? Do we halt roll-out of an update, or do we put effort in chasing volunteers? Or do we ignore the warning and just let it be?
