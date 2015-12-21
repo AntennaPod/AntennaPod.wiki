@@ -1,6 +1,7 @@
 ### Info for users
 * [About AntennaPod](About AntennaPod)
 * [Help test AntennaPod](Help test AntennaPod)
+* [Frequently Asked Questions](FAQ)
 * [Supported languages](Supported languages)
 * [The New, The Played and the Unplayed](The New, The Played and the Unplayed)
 * [Using Soundcloud and Mixcloud channels](Soundcloud and Mixcloud in AntennaPod)
