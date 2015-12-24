@@ -3,3 +3,8 @@ A: If you installed AntennaPod via F-Droid, Flattr unfortunately doesn't work. T
 
 **Q: When does an episode get marked 'played' or 'seen'?**<br>
 A: Well, we've got a dedicated wiki-page for that: [The New, The Played and the Unplayed](The New, The Played and the Unplayed)
+
+**Q: How do I keep my set up when changing to a new device?**<br>
+A: 1) To transfer your subscriptions, you can make an OPML export. This won't save any additional information like settings or episode status.<br>
+2) You can use gpodder to sync subscriptions and episode (marked as played, playback position etc.). This will neither save your settings, nor the queue, nor favorites. (While the later is "supported" (or rather claimed to be) by gpodder, we could never figure out how their API actually works)<br>
+3) If your old device is rooted, you can try to copy AntennaPods database, preferences and deownloads from one device to the other. You could try to use TitaniumBackup for example (if you get an error about missing files, you probably have to change that manually in the backup or use the app CheatDroid). Obviously, this is not supported, but you can ask the community for help on [our Google forum](https://groups.google.com/forum/#!forum/antennapod) (e.g. [how to keep my set up when changing to a new device...](https://groups.google.com/forum/#!topic/antennapod/cN3SbuB0-Bo)).
