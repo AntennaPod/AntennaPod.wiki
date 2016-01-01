@@ -8,3 +8,9 @@ A: Well, we've got a dedicated wiki-page for that: [The New, The Played and the 
 A: 1) To transfer your subscriptions, you can make an OPML export. This won't save any additional information like settings or episode status.<br>
 2) You can use gpodder to sync subscriptions and episode (marked as played, playback position etc.). This will neither save your settings, nor the queue, nor favorites. (While the later is "supported" (or rather claimed to be) by gpodder, we could never figure out how their API actually works)<br>
 3) If your old device is rooted, you can try to copy AntennaPods database, preferences and deownloads from one device to the other. You could try to use TitaniumBackup for example (if you get an error about missing files, you probably have to change that manually in the backup or use the app CheatDroid). Obviously, this is not supported, but you can ask the community for help on [our Google forum](https://groups.google.com/forum/#!forum/antennapod) (e.g. [how to keep my set up when changing to a new device...](https://groups.google.com/forum/#!topic/antennapod/cN3SbuB0-Bo)).
+
+**Q: The AntennaPod on F-Droid is a (few) release(s) behind on Google Play, can you update it?**<br>
+A: Nope, unfortunately not, as the repository there is not maintained by the developers of AntennaPod. If you want to report the issue, you can check the [F-Droid Data repository](https://gitlab.com/fdroid/fdroiddata/issues) if the issue is already discussed and create a new issue if needed.
+
+**Q: I installed AntennaPod on F-Droid, can I join the Beta programme?**<br>
+A: Nope, unfortunately not, as the repository there is not maintained by the developers of AntennaPod. If you want to help with beta testing, you can find the [latest builds here](https://www.dropbox.com/sh/4h2kfa2d2jesnu8/AABF7u5QsOn8Lg8MDie4Z4Ama?dl=0) and install them manually.
