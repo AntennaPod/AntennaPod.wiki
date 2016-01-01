@@ -12,5 +12,5 @@ A: 1) To transfer your subscriptions, you can make an OPML export. This won't sa
 **Q: The AntennaPod on F-Droid is a (few) release(s) behind on Google Play, can you update it?**<br>
 A: Nope, unfortunately not, as the repository there is not maintained by the developers of AntennaPod. If you want to report the issue, you can check the [F-Droid Data repository](https://gitlab.com/fdroid/fdroiddata/issues) if the issue is already discussed and create a new issue if needed.
 
-**Q: I installed AntennaPod on F-Droid, can I join the Beta programme?**<br>
+**Q: I installed AntennaPod via F-Droid, can I join the Beta programme?**<br>
 A: Nope, unfortunately not, as the repository there is not maintained by the developers of AntennaPod. If you want to help with beta testing, you can find the [latest builds here](https://www.dropbox.com/sh/4h2kfa2d2jesnu8/AABF7u5QsOn8Lg8MDie4Z4Ama?dl=0) and install them manually.
