@@ -53,7 +53,7 @@ All data ever entered for a project gets stored in the 'Translation Memory' of T
 
 Reference: [#1257 Old translated strings still available?](https://github.com/AntennaPod/AntennaPod/issues/1257)
 
-##How to update the Enlglish (source) strings?
+##How to update the English (source) strings?
 Source strings (English) are stored in [ AntennaPod/core/src/main/res/values/strings.xml
 ](https://github.com/AntennaPod/AntennaPod/blob/develop/core/src/main/res/values/strings.xml); you do a Pull Request to update that file. When making changes to the source language, please use American spelling.
 
