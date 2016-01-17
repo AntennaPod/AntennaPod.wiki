@@ -15,8 +15,8 @@ A: Nope, unfortunately not, as the repository there is not maintained by the dev
 **Q: I installed AntennaPod via F-Droid, can I join the Beta programme?**<br>
 A: Nope, unfortunately not, as the repository there is not maintained by the developers of AntennaPod. They just pull whenever we tag a new release. If you want to help with beta testing, you can find the [latest builds here](https://www.dropbox.com/sh/4h2kfa2d2jesnu8/AABF7u5QsOn8Lg8MDie4Z4Ama?dl=0) and install them manually.
 
-**Q: How does Episode Cleanup work? When does it kick into play?**
-A: If an episode isn't in the queue and it isn't marked as a favorite, then it can be deleted if space is needed for new episodes. This happens when the auto download algorithm makes a list of files it "wants" to download. Then AP checks how much space there's left in the cache and how many files need to be cleaned up.
+**Q: How does Episode Cleanup work? When does it kick into play?**<br>
+A: If an episode isn't in the queue and it isn't marked as a favourite, then it can be deleted if space is needed for new episodes. This happens when the auto download algorithm makes a list of files it "wants" to download. Then AP checks how much space there's left in the cache and how many files need to be cleaned up.
 
-**Q: How do Episode Cleanup and Auto Delete differ?**
+**Q: How do Episode Cleanup and Auto Delete differ?**<br>
 Auto Delete is aggressive, it'll get rid of the file as soon as possible (when playback completed). Episode Cleanup only deletes anything if the space is needed, i.e. it is much more defensive. The latter also can delete files that have not been completed.
