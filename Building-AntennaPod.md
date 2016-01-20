@@ -45,7 +45,7 @@ There are several different tools available for building AntennaPod. You only ha
 
 ### Building in Android Studio
 - In [Android Studio](https://developer.android.com/sdk/index.html), go to File → Import Project…
-- Select the root directoy of the AntennaPod repository and click "OK".
+- Select the root directory of the AntennaPod repository and click "OK".
 - Select "import project from external model"
 - Select "gradle" in the list below "import project from external model" and click "Next"
 - Select "Use default gradle wrapper". You can also configure Android Studio to use the version of gradle that is installed on your system, but you have to make sure that it is compatible with the project's setup. See `Building on the command-line with gradle` for a detailed description of the wrapper script. 
