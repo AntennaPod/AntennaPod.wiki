@@ -4,7 +4,7 @@
 * [Frequently Asked Questions](FAQ)
 * [Supported languages](Supported languages)
 * [The New, The Played and the Unplayed](The New, The Played and the Unplayed)
-* [Using Soundcloud and Mixcloud channels](Soundcloud and Mixcloud in AntennaPod)
+* [Using Soundcloud, Mixcloud & YouTube channels](Soundcloud and Mixcloud in AntennaPod)
 
 ### Developer- and contributers' info
 * [Building AntennaPod](Building AntennaPod)
