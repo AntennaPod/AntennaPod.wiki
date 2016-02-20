@@ -5,7 +5,10 @@ We got some questions about support for platforms like Soundcloud, Mixcloud and 
 
 **Mixcloud** unfortunately doesn't offer this option for content creators. As always, there's someone in the podcasting community to come up with a solution. You should [check out the options](http://www.openparenthesis.org/2015/01/05/mixcloud-to-rss-with-enclosures) as laid out in this post.
 
-**YouTube** allows you subscribe to a channel's feed: Just add the URL of the user/channel (`https://www.youtube.com/user/USERNAME` or `https://www.youtube.com/channel/CHANNEL_ID`) in AntennaPod. You should be presented with an dialog with the option 'RSS'; tap to add the feed. *Note that AntennaPod cannot automatically download the videos*, as YouTube doesn't use so-called enclosure tags (code that provide a link to a downloadable video file). But it is a way to get notified about new episodes.<br>
+**YouTube** allows you subscribe to a channel's feed, but:<br>
+1) AntennaPod cannot automatically download the videos, as YouTube doesn't use so-called enclosure tags (code that provide a link to a downloadable video file).<br>
+2) You won't have an image connected to your subscription, as YouTube doesn't include it in the feeds.<br>
+But it is a way to get notified about new episodes. Just add the URL of the user/channel (`https://www.youtube.com/user/USERNAME` or `https://www.youtube.com/channel/CHANNEL_ID`) in AntennaPod. You should be presented with an dialog with the option 'RSS'; tap to add the feed.<br>
 If that doesn't work as described, add `https://www.youtube.com/feeds/videos.xml?channel_id=<CHANNEL_ID>` to AntennaPod. You can find the channel id in the URL of the channel. If the channel you want to subscribe to is a user account (with a URL like youtube.com/user/UserName), you can contact the user to ask for their channel id (here it's explained [how users can find their channel id](https://support.google.com/youtube/answer/3250431?hl=en)).
 
 We don't have any information on **other platforms**, as you can see. We're happy to include it here if you share your thoughts via the [Google group](https://groups.google.com/forum/#!topic/antennapod), but you can also include basic info and references on this wiki page :)
