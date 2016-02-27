@@ -1,49 +1,46 @@
-Here's a list of available languages for the app, and the extend to which they are translated. The threshold for this list is set at 60% (translated strings), but languages with fewer translations are also included in the app. You are invited to help [update the translations](Updating Translations).
+Here's a list of available languages for the app, and the extend to which they are translated. As you can see, not all languages are not fully supported yet. **You are invited to help [update the translations](Updating Translations).**
 
-*Last update of this list: 20 November 2015.<br />
-Data taken from the ['English' resource on Transifex](https://www.transifex.com/antennapod/antennapod/english/) (available after logging in).*
+*Last update of this list: 27 February 2016.<br />
+Data taken from [Antennapod's resource pages on Transifex](https://www.transifex.com/antennapod/antennapod/content/) (available after logging in).*
 
-* English (source language) // 100% // Nov 01, 04:03p.m. // [en]
+| Language name             | Language code | Android strings translated | Description strings translated|
+|---------------------------|---------------|----------------------------|-------------------------------|
+| English                   | en            | 100 %                      | 100 % [2]                     |
+| Korean                    | ko            | 100 %                      | 67 %                          |
+| Swedish (Sweden)          | sv_SE         | 100 %                      | 100 % [2]                     |
+| German                    | de            | 100 %                      | 100 %                         |
+| French                    | fr            | 100 %                      | 100 % [2]                     |
+| Catalan                   | ca            | 100 %                      | --                            |
+| Czech (Czech Republic)    | cs_CZ         | 100 %                      | --                            |
+| Dutch                     | nl            | 100 %                      | 2 %                           |
+| Japanese                  | ja            | 100 %                      | 100 % [2]                     |
+| Portugese [1]             | pt            | 100 %                      | 100 % [3]                     |
+| Portugese (Brazil) [1]    | pt_BR         | 55 %                       | --                            |
+| Ukrainian (Ukraine)       | uk_UA         | 100 %                      | 100 %                         |
+| Spanish [1]               | es            | 100 %                      | 100 %                         |
+| Spanish (Spain) [1]       | es_ES         | 40 %                       | --                            |
+| Norwegian Bokmål (Norway) | nb_NO         | 91 %                       | 67 % [3]                      |
+| Russian (Russia)          | ru_RU         | 89 %                       | --                            |
+| Turkish                   | tr            | 88 %                       | --                            |
+| Chinese (China)           | zh_CN         | 86 %                       | --                            |
+| Polish (Poland) [1]       | pl_PL         | 86 %                       | --                            |
+| Polish [1]                | pl            | 12 %                       | --                            |
+| Italian (Italy) [1]       | it_IT         | 80 %                       | 23 % [2]                      |
+| Italian [1]               | it            | 49 %                       | --                            |
+| Hebrew (Israel)           | he_IL         | 66 %                       | --                            |
+| Greek                     | el            | 63 %                       | --                            |
+| Danish                    | da            | 61 %                       | --                            |
+| Hindi (India)             | hi_IN         | 46 %                       | --                            |
+| Romanian (Romania)        | ro_RO         | 39 %                       | --                            |
+| Azerbaijani               | az            | 34 %                       | --                            |
+| Arabic                    | ar            | 18 %                       | --                            |
+| Kannada (India)           | kn_IN         | 13 %                       | --                            |
+| Vietnamese                | vi            | 5 %                        | --                            |
+|                           |               |                            |                               |
 
-* French // 100% // Nov 08, 10:00a.m. // [fr]
-
-* Japanese // 100% // Nov 08, 08:19a.m. // [ja]
-
-* Ukrainian (Ukraine) // 100% // Nov 08, 01:25a.m. // [uk_UA]
-
-* Czech (Czech Republic) // 100% // Nov 03, 06:30p.m. // [cs_CZ]
-
-* Portuguese // 100% // Nov 03, 05:42p.m. // [pt]
-
-* Spanish // 100% // Nov 03, 05:03p.m. // [es]
-
-* Swedish (Sweden) // 100% // Nov 02, 09:23a.m. // [sv_SE]
-
-* German // 100% // Nov 01, 05:09p.m. // [de]
-
-* Norwegian Bokmål (Norway) // 99% // Nov 01, 04:03p.m. // [nb_NO]
-
-* Dutch // 99% // Nov 01, 04:03p.m. // [nl]
-
-* Catalan // 98% // Nov 01, 04:03p.m. // [ca]
-
-* Turkish // 95% // Nov 07, 09:54a.m. // [tr]
-
-* Korean // 93% // Nov 01, 04:03p.m. // [ko]
-
-* Chinese (China) // 90% // Nov 01, 04:03p.m. // [zh_CN]
-
-* Italian (Italy) // 85% // Nov 01, 04:03p.m. // [it_IT]
-
-* Hebrew (Israel) // 74% // Nov 1st, 5:03 pm // [he_IL]
-
-* Russian (Russia) // 74% // Nov 1st, 5:03 pm // [ru_RU]
-
-* Polish (Poland) // 68% // Nov 1st, 5:03 pm // [pl_PL]
-
-* Danish // 68% // Nov 1st, 5:03 pm // [da]
-
-* Portuguese (Brazil) // 62% // Nov 1st, 5:03 pm [pt_BR]
+[1] Double language (xx and xx_YY)<br>
+[2] updated description in Google Play<br>
+[3] auto-translate offered in Google Play
 
 ---
 Note that 'available' here means that translations are available. As languages need to be manually added into AntennaPod, it may be possible that one of the above languages is not actually available. If that's the case, please let the developers know by creating a [new issue](https://github.com/AntennaPod/AntennaPod/issues/new) or create a Pull Request to add the relevant data in [AntennaPod/.tx/config](https://github.com/AntennaPod/AntennaPod/blob/develop/.tx/config) yourself.
