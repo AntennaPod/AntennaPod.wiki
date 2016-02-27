@@ -8,7 +8,6 @@ Execute the following commands to download the AntennaPod repository and the rep
 	
 	git clone --recursive https://github.com/danieloeh/AntennaPod.git  
 	
-	
 ### Set up the Android SDK
 In order to be able to build the app, you should download the following SDK components:
   
@@ -17,17 +16,6 @@ In order to be able to build the app, you should download the following SDK comp
 - Android support repository
 - Android support library
 
-#### .jar dependencies (not necessary for gradle)
-Create a new directory called `libs` in the root directory of the AntennaPod repository. Next, download the following libraries and move their jar-file into the `libs` directory:  
-
-- [flattr4j](http://www.shredzone.org/attachments/download/250/flattr4j-core-2.7.jar)
-- [Apache Commons Lang](http://commons.apache.org/lang/download_lang.cgi)
-- [Apache Commons IO](http://commons.apache.org/io/download_io.cgi)
-- [NineOldAndroids](https://github.com/downloads/JakeWharton/NineOldAndroids/nineoldandroids-2.4.0.jar)
-	
-### Pulling from the main repository
-
-This repository uses git submodules. That means you should run `git submodule update` every time you pull from the main repository to receive any changes in the submodules. You have to run 'git submodule init' before your first build.
 
 ## Optional: Enter flattr API keys
 AntennaPod accesses the Flattr API for flattring podcasts. In order to gain access, a client ID and a client secret is required, which you can get by registering a new app on the flattr website. The official API credentials have been excluded from the public source code.  
