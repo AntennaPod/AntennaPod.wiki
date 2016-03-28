@@ -4,7 +4,7 @@ An episode in Antennapod runs through three stages, generally; from New to Unpla
 ------------- | ------------- | -------------
 | Has a green NEW label | White text | Greyed-out text |
 | Any item that the user did not interact with (and thus hasn't noticed)** | Any item which has been interacted with by the user**, but has not been played yet | Any item which has been played, or has been marked as played by the user
-No action has been taken | _New → unplayed_<br>- User added item to the queue<br>- User swiped item from new episodes<br>- User refreshed item's feed<br>- User downloaded item's media<br>- User marked all episodes of a feed as 'seen' (see [#1144](https://github.com/AntennaPod/AntennaPod/issues/1144)) | _New or Unplayed/Seen → Played_<br>- User (manually) marked item as played<br><br>_Unplayed/Seen → Played_<br>- User swiped item from queue<br>- User played item to the end<br>- Item was smart marked as played (item was played almost to the end) |
+No action has been taken | _New → Unplayed_<br>- User added item to the queue<br>- User swiped item from new episodes<br>- User refreshed item's feed<br>- User downloaded item's media (manually or via auto download)<br>- User marked all episodes of a feed as 'seen' (see [#1144](https://github.com/AntennaPod/AntennaPod/issues/1144)) | _New or Unplayed/Seen → Played_<br>- User (manually) marked item as played<br><br>_Unplayed/Seen → Played_<br>- User swiped item from queue<br>- User played item to the end<br>- Item was smart marked as played (item was played almost to the end) |
 | Consequences (e.g. regarding auto-download)? |
 | NL: nieuw | NL: niet afgespeeld | NL: afgespeeld |
 
