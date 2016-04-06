@@ -26,6 +26,7 @@ From the AntennaPod root folder with git in a branch specific to these new trans
 ```
 # get the new translations
 tx pull -a
+[At this point, you, the maintainer, might have to add new languages to the Transifex config. This is pretty straightforward - We believe in you!]
 # commit the new translations
 git commit ...
 # push the new translations up to GitHub
