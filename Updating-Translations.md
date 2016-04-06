@@ -71,10 +71,8 @@ Source strings are uploaded to Transifex one to two weeks prior to release. The 
 ([AntennaPod/core/src/main/java/de/danoeh/antennapod/core/util/LangUtils.java](https://github.com/AntennaPod/AntennaPod/blob/develop/core/src/main/java/de/danoeh/antennapod/core/util/LangUtils.java) seems to just tell the user what language a certain podcast is in. Doesn't have anything to do with translations.)
 
 ## Adding a new language
-1. Start off with translating AntennaPod on Transifex. You can ask on the [Google group](https://groups.google.com/forum/#!forum/antennapod) for help with translations work. When you're done:
-2. a) change the Transifex configuration file and do a pull request to add another language that's been translated*, OR<br />
-b) create a [new issue](https://github.com/AntennaPod/AntennaPod/issues/new) to request a change of the file, if you're unsure what you should add to the configuration file
-3. Register for the [Beta programme](Help test AntennaPod) to be able to check your translations in context before it gets released to the general public.
-4. Wait for the main developers to import the latest strings from Transifex (often done a few days before release)
+1. Start off with translating AntennaPod on [Transifex](https://www.transifex.com/antennapod/antennapod/). You can ask on the [Google group](https://groups.google.com/forum/#!forum/antennapod) for help with translations work.
+2. Register for the [Beta programme](Help test AntennaPod) to be able to check your translations in context before it gets released to the general public.
+3. Wait for the main developers to change the Transifex configuration file and merge the latest strings from Transifex (often done a few days before release)
 
 \* Regarding the configuration file change, we need to be kind of careful with what we pull from Transifex, if a language is empty then we've had the build break as a result. Also if the destination file isn't correct the build will break.
