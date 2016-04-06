@@ -75,4 +75,4 @@ Source strings are uploaded to Transifex one to two weeks prior to release. The 
 2. Register for the [Beta programme](Help test AntennaPod) to be able to check your translations in context before it gets released to the general public.
 3. Wait for the main developers to change the Transifex configuration file and merge the latest strings from Transifex (often done a few days before release)
 
-\* Regarding the configuration file change, we need to be kind of careful with what we pull from Transifex, if a language is empty then we've had the build break as a result. Also if the destination file isn't correct the build will break.
+\* Regarding the configuration file change, we need to be kind of careful with what we pull from Transifex: If the language file isn't correct, the build will break.
