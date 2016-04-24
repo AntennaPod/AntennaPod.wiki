@@ -6,7 +6,7 @@ A: Well, we've got a dedicated wiki-page for that: [The New, The Played and the 
 
 **Q: How do I keep my set up when changing to a new device?**<br>
 A: 1) To transfer your subscriptions, you can make an OPML export. This won't save any additional information like settings or episode status. The file will be removed from its original location when uninstalling the app, so be sure to copy it to another folder (or to your computer).<br>
-2) You can use godder.net to sync subscriptions and episode (marked as played, playback position etc.). This will neither save your settings, nor the queue, nor favourites. (While the later is "supported", there seem to be some issues with gPodder's API)<br>
+2) You can use gpodder.net to sync subscriptions and episode (marked as played, playback position etc.). This will neither save your settings, nor the queue, nor favourites. (While the later is "supported", there seem to be some issues with gPodder's API)<br>
 3) If your old device is rooted, you can try to copy AntennaPods database, preferences and downloads from one device to the other. You could try to use TitaniumBackup for example (if you get an error about missing files, you probably have to change that manually in the backup or use the app CheatDroid). Obviously, this is not supported, but you can ask the community for help on [our Google forum](https://groups.google.com/forum/#!forum/antennapod) (e.g. [how to keep my set up when changing to a new device...](https://groups.google.com/forum/#!topic/antennapod/cN3SbuB0-Bo)).
 
 **Q: The AntennaPod on F-Droid is a (few) release(s) behind on Google Play, can you update it?**<br>
