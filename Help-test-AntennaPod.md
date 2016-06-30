@@ -5,7 +5,7 @@ Minor issues often crop up after major updates, and they're only discovered via 
 **If you're interested, it would be very helpful if you would join the alpha or beta test programme. A critical eye and the ability to explain what's going wrong would help us catch these bugs before they go all the way to production. In addition, if you see something you don't like you're more likely to get it changed to match what you do want.**
 
 # Beta Testing
-So you want to have the latest and greatest? That's certainly possible! Simply visit the AntennaPod listing in the Play store and go to "Become a beta tester" at the bottom of the page. Or, if you're at your computer, you can go to [this url](https://play.google.com/apps/testing/de.danoeh.antennapod).<br />
+<img src ="https://cloud.githubusercontent.com/assets/11229646/16482648/fea0aafc-3eb0-11e6-8be8-763ee87632f6.png" alt="Become a beta tester!" width="250px" align="right">So you want to have the latest and greatest? That's certainly possible! *Simply visit the AntennaPod listing in the Play store and go to "Become a beta tester" at the bottom of the page.* Or, if you're at your computer, you can go to [this url](https://play.google.com/apps/testing/de.danoeh.antennapod).<br />
 <sub>Don't forget to join the [AntennaPod Beta community](https://plus.google.com/communities/105484485757508984859) on Google Plus to share your thoughts and experiences with developers and other users!</sub>
 
 # Alpha Testing
