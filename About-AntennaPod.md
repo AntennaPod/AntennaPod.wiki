@@ -2,13 +2,13 @@ AntennaPod is a podcast manager that gives you instant access to millions of fre
 
 But most importantly: Download, stream or queue episodes and enjoy them the way you like with adjustable playback speeds, chapter support and a sleep timer. You can even show your love to the content creators  with our Flattr integration.
 
-Made by podcast-enthousiast, AntennaPod is free in all senses of the word: open source, no costs, no ads.
+Made by podcast-enthusiasts, AntennaPod is free in all senses of the word: open source, no costs, no ads.
 
 # All features
 
 IMPORT, ORGANIZE AND PLAY<br>
 * Add and import feeds via the iTunes and gPodder.net directories, OPML files and RSS or Atom links<br>
-* Manage playback from anywhere: homescreen widget, system notification and earplug and bluetooth controls<br>
+* Manage playback from anywhere: homescreen widget, system notification and earplug and Bluetooth controls<br>
 * Enjoy listening your way with adjustable playback speed, chapter support (MP3, VorbisComment and Podlove), remembered playback position and an advanced sleep timer (shake to reset, lower volume and slow down playback)<br>
 * Access password-protected feeds and episodes<br>
 * Take advantage of [paged feeds](www.podlove.org/paged-feeds)
