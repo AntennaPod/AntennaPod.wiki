@@ -11,7 +11,7 @@ IMPORT, ORGANIZE AND PLAY<br>
 * Manage playback from anywhere: homescreen widget, system notification and earplug and Bluetooth controls<br>
 * Enjoy listening your way with adjustable playback speed, chapter support (MP3, VorbisComment and Podlove), remembered playback position and an advanced sleep timer (shake to reset, lower volume and slow down playback)<br>
 * Access password-protected feeds and episodes<br>
-* Take advantage of [paged feeds](www.podlove.org/paged-feeds)
+* Take advantage of [paged feeds](https://podlove.org/paged-feeds/)
 
 KEEP TRACK, SHARE & APPRECIATE<br>
 * Keep track of the best of the best by marking episodes as favourites<br>
