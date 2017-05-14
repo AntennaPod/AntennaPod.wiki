@@ -2,7 +2,7 @@
 A: If you installed AntennaPod via F-Droid, Flattr unfortunately doesn't work. The API key that Flattr requires cannot be hard-coded into AntennaPod and thus can't be included in the version on F-Droid. Sorry!
 
 **Q: When does an episode get marked 'played' or 'seen'?**<br>
-A: Well, we've got a dedicated wiki-page for that: [The New, The Played and the Unplayed](The New, The Played and the Unplayed)
+A: Well, we've got a dedicated wiki-page for that: [The New, The Played and the Unplayed](The-New,-The-Played-and-the-Unplayed).
 
 **Q: How do I keep my set up when changing to a new device?**<br>
 A: 1) To transfer your subscriptions, you can make an OPML export. This won't save any additional information like settings or episode status. The file will be removed from its original location when uninstalling the app, so be sure to copy it to another folder (or to your computer).<br>
