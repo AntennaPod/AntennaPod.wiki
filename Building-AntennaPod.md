@@ -6,7 +6,7 @@
 
 Execute the following commands to download the AntennaPod repository and the repositories of its library projects:
 	
-	git clone --recursive https://github.com/danieloeh/AntennaPod.git  
+	git clone --recursive https://github.com/AntennaPod/AntennaPod.git  
 	
 ### Set up the Android SDK
 In order to be able to build the app, you should download the following SDK components:
