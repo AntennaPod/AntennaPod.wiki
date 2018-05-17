@@ -4,6 +4,7 @@
 * [Frequently Asked Questions](https://github.com/AntennaPod/AntennaPod/wiki/FAQ)
 * [Supported languages](https://github.com/AntennaPod/AntennaPod/wiki/Supported-languages)
 * [Using Soundcloud, Mixcloud & YouTube channels](https://github.com/AntennaPod/AntennaPod/wiki/Soundcloud-and-Mixcloud-in-AntennaPod)
+* [Automate Subscriptions Update with 3rd-party applications](https://github.com/AntennaPod/AntennaPod/wiki/Automate-Subscriptions-Update-with-3rd-party-automation-applications)
 
 ### Developer- and contributers' info
 * [Building AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Building-AntennaPod)
