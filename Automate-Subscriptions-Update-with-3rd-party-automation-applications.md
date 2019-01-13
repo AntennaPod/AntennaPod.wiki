@@ -1,4 +1,4 @@
-***Note:*** This feature is not in the current (`v1.6.5`) release. It **will be** available in the next release.
+***Note:*** This feature is available starting in `v1.7.0` release.
 
 ---
 
