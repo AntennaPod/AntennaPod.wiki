@@ -22,7 +22,7 @@ A: If an episode isn't in the queue and it isn't marked as a favourite, then it 
 Auto Delete is aggressive, it'll get rid of the file as soon as possible (when playback completed). Episode Cleanup only deletes anything if the space is needed, i.e. it is much more defensive. The latter also can delete files that have not been completed.
 
 **Q: How do I add a feed manually by URL?**<br>
-Click on the hamburger ("three lines" icon on the top left). Choose "Add Podcast". Type the podcast URL in "Add Podcast bu URL" then click "CONFIRM". Then click on "SUBSCRIBE" and then click "OPEN PODCAST".
+Click on the hamburger ("three lines" icon on the top left). Choose "Add Podcast". Type the podcast URL in "Add Podcast by URL" then click "CONFIRM". Then click on "SUBSCRIBE" and then click "OPEN PODCAST".
 
 **Q: What determines the order in which episodes end up in the queue?**<br>
 [ANSWER NEEDS WORK] Downloads occur in parallel. Whichever download finishes first gets added to the queue, followed by the next item, and then the next.
