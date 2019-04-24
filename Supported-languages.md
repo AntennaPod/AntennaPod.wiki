@@ -27,7 +27,7 @@ Data taken from [Antennapod's resource pages on Transifex](https://www.transifex
 | Polish [1]                | pl            | 12 %                       | --                            |
 | Italian (Italy) [1]       | it_IT         | 80 %                       | 23 % [2]                      |
 | Italian [1]               | it            | 49 %                       | --                            |
-| Hebrew (Israel)           | he_IL         | 66 %                       | --                            |
+| Hebrew (Israel)           | he_IL         | 100 %                      | 100 %                         |
 | Greek                     | el            | 63 %                       | --                            |
 | Danish                    | da            | 61 %                       | --                            |
 | Hindi (India)             | hi_IN         | 46 %                       | --                            |
