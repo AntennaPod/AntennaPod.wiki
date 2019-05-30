@@ -17,7 +17,7 @@ In order to be able to build the app, you should download the following SDK comp
 - Android support library
 
 
-## Optional: Enter flattr API keys
+## Step 2: (Optional) Enter flattr API keys
 AntennaPod accesses the Flattr API for flattring podcasts. In order to gain access, a client ID and a client secret is required, which you can get by registering a new app on the flattr website. The official API credentials have been excluded from the public source code.  
 
 You can enter your own API credentials in the `gradle.properties` file in the root folder of the project like this:
