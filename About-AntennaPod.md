@@ -25,11 +25,3 @@ CONTROL THE SYSTEM
 * Use AntennaPod [in your language](Supported languages)<br>
 * Adapt to your environment using the light and dark theme<br>
 * Back-up your subscriptions with the gPodder.net integration and OPML export
-
-# Join the AntennaPod community!
-AntennaPod is under active development by volunteers. You can contribute too, with code or with comment!
-
-* You're at the right spot - this very [GitHub project](https://www.github.com/AntennaPod/AntennaPod) - to share feature requests, bug reports and code contributions.
-* If you want to go more abstract and share your ideas, favourite podcasting moments and gratitude to all the volunteers, you should visit our [Google Group](https://groups.google.com/forum/#!forum/antennapod).
-* In case you encounter some translation mistakes, or want to AntennaPod to support your language, go over to to our [Transifex project](https://www.transifex.com/antennapod/antennapod) to give a helping hand.
-* And definitely check out our [Beta Testing programme](Help-test-AntennaPod) to get the latest features first!
