@@ -1,4 +1,4 @@
-Here's a list of available languages for the app, and the extend to which they are translated. As you can see, not all languages are not fully supported yet. **You are invited to help [update the translations](Updating Translations).**
+Here's a list of available languages for the app, and the extend to which they are translated. As you can see, not all languages are not fully supported yet. **You are invited to help [update the translations](Updating-Translations).**
 
 *Last update of this list: 27 February 2016.<br />
 Data taken from [Antennapod's resource pages on Transifex](https://www.transifex.com/antennapod/antennapod/content/) (available after logging in).*
