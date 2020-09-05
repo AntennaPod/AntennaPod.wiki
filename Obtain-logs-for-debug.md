@@ -1,3 +1,9 @@
+---
+
+This wiki contains the developer documentation for AntennaPod. If you are a user and you are looking for help, have a look at our [website](https://antennapod.org/faq)!
+
+---
+
 Prerequisites: Android SDK is installed on your computer. Specifically, `adb` is available.
 
 On command line:
