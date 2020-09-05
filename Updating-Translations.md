@@ -1,3 +1,9 @@
+---
+
+This wiki contains the developer documentation for AntennaPod. If you are a user and you are looking for help, have a look at our [website](https://antennapod.org/faq)!
+
+---
+
 Transifex is used to do translation work for AntennaPod ([project page](https://www.transifex.com/antennapod/antennapod/)).
 
 **On this page:**
