@@ -1,3 +1,9 @@
+---
+
+This wiki contains the developer documentation for AntennaPod. If you are a user and you are looking for help, have a look at our [website](https://antennapod.org/faq)!
+
+---
+
 ## Basics
 * Run Unit Tests
 * Smaller changes can just be tested on one device (until release time)
