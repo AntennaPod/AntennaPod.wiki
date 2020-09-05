@@ -1,13 +1,8 @@
-Welcome to the AntennaPod wiki! The place to store important information for users, developers and contributors alike.
+---
 
-### Info for users
-* [About AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/About-AntennaPod)
-* [Help test AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Help-test-AntennaPod)
-* [Supported languages](https://github.com/AntennaPod/AntennaPod/wiki/Supported-languages)
-* [The New, The Played and the Unplayed](The-New,-The-Played-and-the-Unplayed)
-* [Using Soundcloud, Mixcloud & YouTube channels](https://github.com/AntennaPod/AntennaPod/wiki/Soundcloud-and-Mixcloud-in-AntennaPod)
-* [Automate Subscriptions Update with 3rd-party applications](https://github.com/AntennaPod/AntennaPod/wiki/Automate-Subscriptions-Update-with-3rd-party-automation-applications)
-* [F.A.Q. (main site)](https://antennapod.org/faq)
+This wiki contains the developer documentation for AntennaPod. If you are a user and you are looking for help, have a look at our [website](https://antennapod.org/faq)!
+
+---
 
 ### Developer- and contributers' info
 * [Building AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Building-AntennaPod)
