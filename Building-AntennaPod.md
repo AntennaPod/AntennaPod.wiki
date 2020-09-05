@@ -1,3 +1,9 @@
+---
+
+This wiki contains the developer documentation for AntennaPod. If you are a user and you are looking for help, have a look at our [website](https://antennapod.org/faq)!
+
+---
+
 ## Step 1: Clone the repository, download dependencies
 
 ### Clone repository
