@@ -6,6 +6,7 @@ This wiki contains the developer documentation for AntennaPod. If you are a user
 
 ### Developer- and contributers' info
 * [Building AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Building-AntennaPod)
+* [Getting test builds](https://github.com/AntennaPod/AntennaPod/wiki/Getting-test-builds)
 * [Updating Translations](https://github.com/AntennaPod/AntennaPod/wiki/Updating-Translations)
 * [Obtain logs for debug](https://github.com/AntennaPod/AntennaPod/wiki/Obtain-logs-for-debug)
 * [Releasing a New Version](https://github.com/AntennaPod/AntennaPod/wiki/Releasing-a-New-Version)
