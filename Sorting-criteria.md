@@ -1,6 +1,12 @@
+---
+
+This wiki contains the developer documentation for AntennaPod. If you are a user and you are looking for help, have a look at our [website](https://antennapod.org/faq)!
+
+---
+
 **This text is only a draft, opened for discussion. It is written as if it were the final user documentation, but its first use will be for specifications in order to develop these features.**
 
-# AntennaPod sorting criteria
+# AntennaPod sorting criteria (draft)
 
 When AntennaPod puts the episodes in the queue, they have to be sorted. There are several ways to do this, they are explained below:
 
