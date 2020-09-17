@@ -4,13 +4,16 @@ This wiki contains the developer documentation for AntennaPod. If you are a user
 
 ---
 
-### Developer- and contributers' info
+### Contributor info
 * [Building AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Building-AntennaPod)
 * [Getting test builds](https://github.com/AntennaPod/AntennaPod/wiki/Getting-test-builds)
-* [Updating Translations](https://github.com/AntennaPod/AntennaPod/wiki/Updating-Translations)
+* [Code style](https://github.com/AntennaPod/AntennaPod/wiki/Code-style)
 * [Obtain logs for debug](https://github.com/AntennaPod/AntennaPod/wiki/Obtain-logs-for-debug)
-* [Releasing a New Version](https://github.com/AntennaPod/AntennaPod/wiki/Releasing-a-New-Version)
 * [Proposal for sorting criteria](https://github.com/AntennaPod/AntennaPod/wiki/Sorting-criteria)
 
-### For producers
+### Maintainer info
+* [Updating Translations](https://github.com/AntennaPod/AntennaPod/wiki/Updating-Translations)
+* [Releasing a New Version](https://github.com/AntennaPod/AntennaPod/wiki/Releasing-a-New-Version)
+
+### Podcast publisher info
 * [Updated feed URLs (301 or 308 redirects)](https://github.com/AntennaPod/AntennaPod/wiki/Updated-feed-URLs-%28301-or-308-redirects%29)
