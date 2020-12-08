@@ -1,4 +1,5 @@
 ### Developer- and contributers' info
+* [Contributing to AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Contributing-to-AntennaPod)
 * [Building AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Building-AntennaPod)
 * [Getting test builds](https://github.com/AntennaPod/AntennaPod/wiki/Getting-test-builds)
 * [Updating Translations](https://github.com/AntennaPod/AntennaPod/wiki/Updating-Translations)
