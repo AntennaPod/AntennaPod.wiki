@@ -11,10 +11,10 @@ Transifex is used to do translation work for AntennaPod ([project page](https://
 * [Questions & Answers](#questions--answers)
 * [Translation files and process](#translation-files-and-process)
 
-#Editing translations
+# Editing translations
 **Online**: Just login to Transifex and register as a translator for the project.
 
-##Offline editing
+## Offline editing
 The basic steps are outlined below. Check the [Transifex guide](http://docs.transifex.com/guides/client) for more extensive info.
 
 ### Install the Transifex Client
