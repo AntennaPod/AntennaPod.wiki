@@ -29,7 +29,7 @@ This document describes what services and accounts are in use for AntennaPod. Th
   - Admin: @ByteHamster
   - Moderators: @ByteHamster, @Keunes
 - Domain/DNS (`antennapod.org`)
-  - Managed by @mfietz
+  - Managed by @ByteHamster
 - Google Groups
   - https://groups.google.com/forum/#!forum/antennapod
   - No longer used, replaced with forum (https://forum.antennapod.org)
@@ -37,11 +37,11 @@ This document describes what services and accounts are in use for AntennaPod. Th
 - Wiki
   - https://github.com/AntennaPod/AntennaPod/wiki
   - Managed on GitHub
-  - Mostly unmaintained
+  - Only for developers, not users
 
 ## Email
-- `@antennapod.org`
-  - Managed by @ByteHamster (mailbox only for `info@`)
+- `info@`
+  - Managed by @ByteHamster and @Keunes
   - Used for the required contact address on Google Play
   - Auto responder tells users to write on forum or GitHub instead
 - `@forum.antennapod.org`
@@ -53,7 +53,7 @@ This document describes what services and accounts are in use for AntennaPod. Th
 - Twitter
   - https://twitter.com/antennapod
   - Email address of @mfietz
-  - @ByteHamster and @mfietz have the password
+  - @ByteHamster, @mfietz, @Keunes have the password
   
 ## Development
 - Translations
