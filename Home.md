@@ -11,6 +11,7 @@ This wiki contains the developer documentation for AntennaPod. If you are a user
 * [Code style](https://github.com/AntennaPod/AntennaPod/wiki/Code-style)
 * [Obtain logs for debug](https://github.com/AntennaPod/AntennaPod/wiki/Obtain-logs-for-debug)
 * [Proposal for sorting criteria](https://github.com/AntennaPod/AntennaPod/wiki/Sorting-criteria)
+* [Infrastructure documentation](https://github.com/AntennaPod/AntennaPod/wiki/Infrastructure-documentation)
 
 ### Maintainer info
 * [Updating Translations](https://github.com/AntennaPod/AntennaPod/wiki/Updating-Translations)
