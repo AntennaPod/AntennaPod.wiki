@@ -7,6 +7,7 @@ This wiki contains the developer documentation for AntennaPod. If you are a user
 ### Contributor info
 * [Contributing to AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Contributing-to-AntennaPod)
 * [Building AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Building-AntennaPod)
+* [Version on F-Droid not up to date](https://github.com/AntennaPod/AntennaPod/wiki/Latest-version-on-F-Droid-(not-up-to-date))
 * [Getting test builds](https://github.com/AntennaPod/AntennaPod/wiki/Getting-test-builds)
 * [Code style](https://github.com/AntennaPod/AntennaPod/wiki/Code-style)
 * [Obtain logs for debug](https://github.com/AntennaPod/AntennaPod/wiki/Obtain-logs-for-debug)
