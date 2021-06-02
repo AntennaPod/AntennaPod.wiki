@@ -1,6 +1,7 @@
 ---
 
-This wiki contains the developer documentation for AntennaPod. If you are a user and you are looking for help, have a look at our [website](https://antennapod.org/faq)!
+This wiki contains the developer documentation for AntennaPod.
+Are you a user and looking for help? Then have a look at [the documentation on our website](https://antennapod.org/documentation/) instead!
 
 ---
 
