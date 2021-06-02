@@ -1,5 +1,5 @@
 ### Contributor info
-* [Contributing to AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Contributing-to-AntennaPod)
+* [Getting accredited on the Contributors page](https://github.com/AntennaPod/AntennaPod/wiki/Getting-accredited-on-the-Contributors-page)
 * [Building AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Building-AntennaPod)
 * [Version on F-Droid not up to date](https://github.com/AntennaPod/AntennaPod/wiki/Latest-version-on-F-Droid-(not-up-to-date))
 * [Getting test builds](https://github.com/AntennaPod/AntennaPod/wiki/Getting-test-builds)
