@@ -7,6 +7,7 @@ Are you a user and looking for help? Then have a look at [the documentation on o
 
 ### Contributor info
 * [The stuff we need help with most](https://github.com/AntennaPod/AntennaPod/projects/2) (project board)
+* [Issue labels & their categories](https://github.com/AntennaPod/AntennaPod/wiki/Issue-label-categories)
 * [Getting accredited on the Contributors page](https://github.com/AntennaPod/AntennaPod/wiki/Getting-accredited-on-the-Contributors-page)
 * [Building AntennaPod](https://github.com/AntennaPod/AntennaPod/wiki/Building-AntennaPod)
 * [Version on F-Droid not up to date](https://github.com/AntennaPod/AntennaPod/wiki/Latest-version-on-F-Droid-(not-up-to-date))
