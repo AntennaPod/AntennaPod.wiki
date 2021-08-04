@@ -16,6 +16,7 @@ Issues are categorised along the following lines. If you create a new label, ple
   * Android Auto
   * Chapters
   * Playback & player screen
+  * (External) storage
 * Needs (`#5F1984`)
   * more info
   * decision
