@@ -13,10 +13,11 @@ Issues are categorised along the following lines. If you create a new label, ple
 * Functionality (`#25365A`)
   * Queue(s)
   * (Chrome)Cast
-  * Android Auto
+  * Interacting devices
   * Chapters
   * Playback & player screen
   * (External) storage
+  * Local feeds
 * Needs (`#5F1984`)
   * more info
   * decision
