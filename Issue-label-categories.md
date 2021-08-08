@@ -25,4 +25,3 @@ Issues are categorised along the following lines. If you create a new label, ple
   * good first issue
 * Close reason (`#CDD9E4`)
   * Won't fix
-  * Duplicate
