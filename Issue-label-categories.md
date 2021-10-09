@@ -18,6 +18,7 @@ Issues are categorised along the following lines. If you create a new label, ple
   * Playback & player screen
   * (External) storage
   * Local feeds
+  * Synchronisation
 * Needs (`#5F1984`)
   * more info
   * decision
