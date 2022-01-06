@@ -25,5 +25,6 @@ Issues are categorised along the following lines. If you create a new label, ple
   * mock-up or user story
   * upstream fix
   * good first issue
+  * awaiting reply
 * Close reason (`#CDD9E4`)
   * Won't fix
