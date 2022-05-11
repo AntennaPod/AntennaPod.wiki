@@ -28,3 +28,4 @@ Issues are categorised along the following lines. If you create a new label, ple
   * awaiting reply
 * Close reason (`#CDD9E4`)
   * Won't fix
+  * No reply
