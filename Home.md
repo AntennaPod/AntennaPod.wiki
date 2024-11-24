@@ -17,5 +17,4 @@ Are you a user and looking for help? Then have a look at [the documentation on o
 * [Infrastructure documentation](https://github.com/AntennaPod/AntennaPod/wiki/Infrastructure-documentation)
 
 ### Maintainer info
-* [Updating Translations](https://github.com/AntennaPod/AntennaPod/wiki/Updating-Translations)
 * [Releasing a New Version](https://github.com/AntennaPod/AntennaPod/wiki/Releasing-a-New-Version)
