@@ -25,8 +25,8 @@ This document describes what services and accounts are in use for AntennaPod. Th
 - Forum (https://forum.antennapod.org)
   - Hosted by @ByteHamster (personal root server)
   - Powered by [Discourse](https://github.com/discourse/discourse)
-  - Admin: @ByteHamster
-  - Moderators: @ByteHamster, @Keunes
+  - Admin: @ByteHamster, @Keunes
+  - Moderators: @ByteHamster, @Keunes, @Matth78
 - Domain/DNS (`antennapod.org`)
   - Managed by @ByteHamster
 - Wiki
