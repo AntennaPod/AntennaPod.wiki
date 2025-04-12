@@ -7,9 +7,8 @@ This document describes what services and accounts are in use for AntennaPod. Th
   - Automatic updates from GitHub tags
   - F-Droid's signing keys
 - Google Play
-  - Developer account owned by @mfietz
-  - @ByteHamster has (nearly full) access
-    - Cannot manage permissions
+  - Developer account owned by project gmail account, recovery email address is project email address
+  - @ByteHamster has full access, @keunes to communications (but also to the project email address, so can restore)
   - Upload using Gradle Play Publisher
     - API key: @ByteHamster
   - AntennaPod signing keys
@@ -32,8 +31,7 @@ This document describes what services and accounts are in use for AntennaPod. Th
   - Managed by @ByteHamster
 - Wiki
   - https://github.com/AntennaPod/AntennaPod/wiki
-  - Managed on GitHub
-  - Only for developers, not users
+  - No longer used
 - Google Groups
   - https://groups.google.com/g/antennapod
   - No longer used, replaced with forum
@@ -48,6 +46,10 @@ This document describes what services and accounts are in use for AntennaPod. Th
   - Managed by @ByteHamster (catch-all mailbox)
   - Used by the forum, checked every 5 minutes
     - Allows to post+reply via email
+- Project email address (not public)
+  - Redirect to @ByteHamster and @Keunes
+  - Used for accounts, recovery email addresses, etc
+- Gmail project email address (not public)
 
 ## Social media
 - Twitter
@@ -58,12 +60,25 @@ This document describes what services and accounts are in use for AntennaPod. Th
   - https://fosstodon.org/@antennapod
   - project email address
   - @ByteHamster, @Keunes have the password
+- Blusky
+  - https://bsky.app/profile/AntennaPod.org
+  - project email address
+  - @Keunes has the password
+- YouTube
+  - https://www.youtube.com/@antennapod-app
+  - Gmail project email address
+  - @ByteHamster has access
+- LinkedIn
+  - https://www.linkedin.com/company/antennapod
 
 ## Development
 - Translations
+  - https://hosted.weblate.org/projects/antennapod/
+  - Team managers @keunes, @ByteHamster
+- Translations (old, for archive purposes)
   - https://transifex.com/antennapod/antennapod
   - Pulled manually before releasing
-  - Team managers @mfietz, @ByteHamster
+  - Team managers @mfietz, @keunes, @ByteHamster
 - Source repo
   - https://github.com/AntennaPod
-  - Organization owners: @ByteHamster, @danieloeh, @mfietz, @TomHennen
+  - Organization owners: @ByteHamster, @danieloeh, @mfietz, @TomHennen, @keunes
