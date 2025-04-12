@@ -63,13 +63,14 @@ This document describes what services and accounts are in use for AntennaPod. Th
 - Blusky
   - https://bsky.app/profile/AntennaPod.org
   - project email address
-  - @Keunes has the password
+  - @Keunes has access
 - YouTube
   - https://www.youtube.com/@antennapod-app
   - Gmail project email address
   - @ByteHamster has access
 - LinkedIn
   - https://www.linkedin.com/company/antennapod
+  - @keunes has access
 
 ## Development
 - Translations
