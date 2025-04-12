@@ -6,6 +6,3 @@
 * [Obtain logs for debug](https://github.com/AntennaPod/AntennaPod/wiki/Obtain-logs-for-debug)
 * [Proposal for sorting criteria](https://github.com/AntennaPod/AntennaPod/wiki/Sorting-criteria)
 * [Infrastructure documentation](https://github.com/AntennaPod/AntennaPod/wiki/Infrastructure-documentation)
-
-### Maintainer info
-* [Releasing a New Version](https://github.com/AntennaPod/AntennaPod/wiki/Releasing-a-New-Version)
