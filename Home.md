@@ -6,7 +6,6 @@ Are you a user and looking for help? Then have a look at [the documentation on o
 ---
 
 ### Contributor info
-* [Issue labels & their categories](https://github.com/AntennaPod/AntennaPod/wiki/Issue-label-categories)
 * [Code structure](https://github.com/AntennaPod/AntennaPod/wiki/Code-structure)
 * [Getting accredited on the Contributors page](https://github.com/AntennaPod/AntennaPod/wiki/Getting-accredited-on-the-Contributors-page)
 * [Getting test builds](https://github.com/AntennaPod/AntennaPod/wiki/Getting-test-builds)
