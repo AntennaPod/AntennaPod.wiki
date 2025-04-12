@@ -82,4 +82,4 @@ This document describes what services and accounts are in use for AntennaPod. Th
   - Team managers @mfietz, @keunes, @ByteHamster
 - Source repo
   - https://github.com/AntennaPod
-  - Organization owners: @ByteHamster, @danieloeh, @mfietz, @TomHennen, @keunes
+  - Organization owners: @ByteHamster, @keunes
