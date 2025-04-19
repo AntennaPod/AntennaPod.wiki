@@ -1,7 +1,0 @@
-### Contributor info
-* [Getting accredited on the Contributors page](https://github.com/AntennaPod/AntennaPod/wiki/Getting-accredited-on-the-Contributors-page)
-* [Getting test builds](https://github.com/AntennaPod/AntennaPod/wiki/Getting-test-builds)
-* [Code structure](https://github.com/AntennaPod/AntennaPod/wiki/Code-structure)
-* [Code style](https://github.com/AntennaPod/AntennaPod/wiki/Code-style)
-* [Proposal for sorting criteria](https://github.com/AntennaPod/AntennaPod/wiki/Sorting-criteria)
-* [Infrastructure documentation](https://github.com/AntennaPod/AntennaPod/wiki/Infrastructure-documentation)
